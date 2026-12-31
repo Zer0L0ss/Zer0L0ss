@@ -5,14 +5,14 @@
 <h2 align="center">Languages and tools</h2>
 
 <p align="center">
-  <img src="assets/rust.svg" height="88" alt="Rust">
-  <img src="assets/python.svg" height="88" alt="Python">
-  <img src="assets/cuda.svg" height="88" alt="CUDA">
-  <img src="assets/blood.svg" height="88" alt="Blood">
-  <img src="assets/powershell.svg" height="88" alt="PowerShell">
-  <img src="assets/bash.svg" height="88" alt="Bash">
-  <img src="assets/git.svg" height="88" alt="Git">
-  <img src="assets/pytest.svg" height="88" alt="pytest">
+  <img src="assets/rust.svg" height="80" alt="Rust">
+  <img src="assets/python.svg" height="80" alt="Python">
+  <img src="assets/cuda.svg" height="80" alt="CUDA">
+  <img src="assets/blood.svg" height="80" alt="Blood">
+  <img src="assets/powershell.svg" height="80" alt="PowerShell">
+  <img src="assets/bash.svg" height="80" alt="Bash">
+  <img src="assets/git.svg" height="80" alt="Git">
+  <img src="assets/pytest.svg" height="80" alt="pytest">
 </p>
 
 <p align="center">
