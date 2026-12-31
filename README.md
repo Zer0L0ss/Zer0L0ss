@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="images/loop.svg" width="100%" alt="How a PPO game bot learns: observe, act, score, update, repeat">
+  <img src="images/ppo.svg" width="100%" alt="How PPO works: observe, act, score, update, repeat">
 </p>
 
 <h3><img src="images/h-tools.svg" width="100%" alt="Languages and tools"></h3>
