@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.svg" width="100%" alt="ZeroLoss">
+  <img src="images/hero.svg" width="100%" alt="A red caped figure in front of a full moon over a dark city">
 </p>
 
 <h3><img src="images/h-interests.svg" width="100%" alt="Interests"></h3>
