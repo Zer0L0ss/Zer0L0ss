@@ -2,27 +2,27 @@
   <img src="assets/banner.svg" width="100%" alt="VeteranOfDeath">
 </p>
 
+<h2 align="center">Interests</h2>
+
+<p align="center">
+  I'm interested in <b>machine learning</b>, mainly <b>PPO bots for games</b>: agents that learn by playing.
+</p>
+
+<p align="center">
+  <img src="assets/loop.svg" width="100%" alt="How a PPO game bot learns: observe, act, score, update, repeat">
+</p>
+
 <h2 align="center">Languages and tools</h2>
 
 <p align="center">
-  <img src="assets/rust.svg" height="74" alt="Rust">
   <img src="assets/python.svg" height="74" alt="Python">
+  <img src="assets/pytorch.svg" height="74" alt="PyTorch">
+  <img src="assets/numpy.svg" height="74" alt="NumPy">
   <img src="assets/cuda.svg" height="74" alt="CUDA">
+  <img src="assets/cpp.svg" height="74" alt="C++">
   <img src="assets/blood.svg" height="74" alt="Blood">
-  <img src="assets/powershell.svg" height="74" alt="PowerShell">
-  <img src="assets/bash.svg" height="74" alt="Bash">
   <img src="assets/git.svg" height="74" alt="Git">
   <img src="assets/pytest.svg" height="74" alt="pytest">
-</p>
-
-<p align="center">
-  <img src="assets/languages.svg" width="100%" alt="Languages in glm-5.4-in-rust: Rust 90.3%, Python 7.4%, CUDA 1.8%, PowerShell and Shell 0.5%">
-</p>
-
-<h2 align="center">Main project</h2>
-
-<p align="center">
-  <a href="https://github.com/VeteranOfDeathy/glm-5.4-in-rust"><img src="assets/glm.svg" width="100%" alt="GLM 5.4 in Rust: run a 754B model on a desktop PC"></a>
 </p>
 
 <h2 align="center">Open source fixes</h2>
