@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="VeteranOfDeath">
+  <img src="images/banner.svg" width="100%" alt="VeteranOfDeath">
 </p>
 
 <h2 align="center">Interests</h2>
@@ -9,20 +9,20 @@
 </p>
 
 <p align="center">
-  <img src="assets/loop.svg" width="100%" alt="How a PPO game bot learns: observe, act, score, update, repeat">
+  <img src="images/loop.svg" width="100%" alt="How a PPO game bot learns: observe, act, score, update, repeat">
 </p>
 
 <h2 align="center">Languages and tools</h2>
 
 <p align="center">
-  <img src="assets/python.svg" height="74" alt="Python">
-  <img src="assets/pytorch.svg" height="74" alt="PyTorch">
-  <img src="assets/numpy.svg" height="74" alt="NumPy">
-  <img src="assets/cuda.svg" height="74" alt="CUDA">
-  <img src="assets/cpp.svg" height="74" alt="C++">
-  <img src="assets/blood.svg" height="74" alt="Blood">
-  <img src="assets/git.svg" height="74" alt="Git">
-  <img src="assets/pytest.svg" height="74" alt="pytest">
+  <img src="images/python.svg" height="74" alt="Python">
+  <img src="images/pytorch.svg" height="74" alt="PyTorch">
+  <img src="images/numpy.svg" height="74" alt="NumPy">
+  <img src="images/cuda.svg" height="74" alt="CUDA">
+  <img src="images/cpp.svg" height="74" alt="C++">
+  <img src="images/blood.svg" height="74" alt="Blood">
+  <img src="images/git.svg" height="74" alt="Git">
+  <img src="images/pytest.svg" height="74" alt="pytest">
 </p>
 
 <h2 align="center">Open source fixes</h2>
